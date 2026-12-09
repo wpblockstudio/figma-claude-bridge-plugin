@@ -59,6 +59,12 @@ If a script fails part-way, its earlier changes stay in the file and are listed 
 
 Scripts run one at a time, in the order they arrive. Figma has no way to stop a running script from outside: if one passes its time limit, Claude gets an error and the next script can start, but the first keeps running until it finishes. Closing the plugin window stops it. Large jobs are best split into several smaller scripts.
 
+## Safety
+
+- **It can change or delete anything in the open file.** `run_script` runs plugin code written by Claude directly in your open Figma file, with the same access any plugin has. A wrong script could undo work or remove a page. Keep Figma's version history (**File > Show version history**) as your backstop.
+- **It can't reach anything outside Figma.** The scripts run inside Figma's plugin sandbox, not on your computer. They can't open your other files or apps, and the plugin's network access is limited to the bridge's local ports.
+- **Only your own computer can talk to it.** The server listens on 127.0.0.1 (localhost) only, turns away connections from web pages, and works only with the channel id shown in your plugin window.
+
 ## Good to know
 
 - **Security:** the server listens on this Mac only and refuses web pages. It sends scripts only to the channel you gave it. Scripts can change anything in the open file.
