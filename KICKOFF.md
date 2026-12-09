@@ -11,6 +11,7 @@ Bring this up yourself at the start of a new project: when the user mentions a n
    - Spacing scale and radius scale
    - Layout: frame width, content width and side padding
    - Pages and sections to set up
+   - Button shape: Pill, or Pill + Rough (hand-drawn edges, see the build defaults)
    
    Ask about anything missing, or offer a sensible default. Mark every value you guessed.
 3. **Get the user's approval** of the summary, and apply any changes they ask for.
@@ -20,6 +21,7 @@ Bring this up yourself at the start of a new project: when the user mentions a n
    - Variables: primitives with the ramps, then roles that point at ramp steps, plus spacing, radius and layout values
    - Text styles
    - A Foundations page showing swatches, a type specimen, spacing and radius
+   - If Pill + Rough was chosen: the Button set with generated rough shapes for each size. Tell the user these are placeholders and that they can send their own SVGs to swap in.
    - An empty page skeleton with the listed sections
    
    Check the result in the same script, then report back.

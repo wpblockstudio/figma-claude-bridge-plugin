@@ -34,7 +34,12 @@ Open-license fonts only.
 - Headings: H1 56/64, H2 44/52, H3 34/42, H4 26/34.
 - Body: 4XL 72/80, 3XL 32/44, 2XL 28/38, XL 24/34, Large 22/32, Regular 18/28, Small 16/24, XS 14/22.
 - Eyebrows: line height equals size, at 16, 18 and 22.
-- Buttons: Default 18/28 Bold, Large 22/32 Bold.
+- Buttons: Small 16/24, Default 18/28, Large 20/30, Bold.
+
+## Components
+
+- Button: one component set with Style (Primary, Secondary, Accent), Size (Small, Default, Large) and Shape properties, plus a Label text property and an optional icon (any icon, left or right). Padding steps: Small 9/27, Default 18/36, Large 27/54. Shape is Pill (full radius) unless the user picks Pill + Rough in the kickoff.
+- Rough buttons (optional): each size gets its own hand-drawn background shape with an organic, painted edge (not regular zigzags), drawn at that size's typical width (about 150x42, 210x64 and 260x82) so stretching stays invisible. The shape is a vector named "Shape", absolutely positioned behind the label, filling the button with Scale constraints and bound to the button's color role. Secondary uses the shape as an outline. Generated shapes are placeholders that the user can replace with their own SVGs.
 
 ## Foundations page
 
