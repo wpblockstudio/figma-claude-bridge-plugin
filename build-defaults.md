@@ -22,7 +22,7 @@ One mode per collection.
 
 - Primitives: a full 50–900 ramp for each color, with the base color at 500.
 - Color roles follow the design's theme. For a dark design, surface/page is dark and text/primary and text/muted are light; for a light design it's the reverse. Set them from the design during the kickoff.
-- Color roles: brand/primary, accent, dark; surface/page, surface/card, surface/section, surface/highlight; text/primary, text/inverse, text/brand-dark; border.
+- Color roles: brand/primary, accent, dark; surface/page, surface/card, surface/section, surface/highlight; text/primary, text/muted, text/inverse, text/brand-dark; border.
 - Spacing (rem steps, 18 root): 4, 9, 18, 27, 36, 54, 72, 96, 108, 144. section-y: 96.
 - Radius (rem steps, 18 root): xs 4, sm 9, md 18, lg 27, xl 36, 2xl 54, pill.
 - Layout: frame width, container max, gutter, and similar layout values.
