@@ -11,7 +11,7 @@ Bring this up yourself at the start of a new project: when the user mentions a n
    - Spacing scale and radius scale
    - Layout: frame width, content width and side padding
    - Pages and sections to set up
-   - Custom button shape: yes or no (see the build defaults)
+   - Buttons: corner style (square, rounded with a radius step, or pill), sizes, styles (such as Primary, Secondary, Accent), text case, icon option, and custom shape yes or no (placeholder SVGs per size that the user can swap for their own). Read these from the design if one is given and mark them as guesses; otherwise ask.
    
    Ask about anything missing, or offer a sensible default. Mark every value you guessed.
 3. **Get the user's approval** of the summary, and apply any changes they ask for.

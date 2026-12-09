@@ -34,11 +34,11 @@ Open-license fonts only.
 - Headings: H1 56/64, H2 44/52, H3 34/42, H4 26/34.
 - Body: 4XL 72/80, 3XL 32/44, 2XL 28/38, XL 24/34, Large 22/32, Regular 18/28, Small 16/24, XS 14/22.
 - Eyebrows: line height equals size, at 16, 18 and 22.
-- Buttons: Small 16/24, Default 18/28, Large 20/30, Bold.
+- Buttons: one text style per button size, for example Small 16/24, Default 18/28, Large 20/30, Bold.
 
 ## Components
 
-- Button: one component set with Style (Primary, Secondary, Accent) and Size (Small, Default, Large) properties, plus a Label text property and an optional icon (any icon, left or right). Padding steps: Small 9/27, Default 18/36, Large 27/54. Corners follow the radius the design calls for, bound to a radius variable.
+- Button: one component set. Its corner style, sizes, styles, text case and custom shape option come from the kickoff, never from a default. Structure: Style and Size variant properties, a Label text property, and an optional icon (any icon, left or right). Padding scales with size on the spacing scale (for example Small 9/27, Default 18/36, Large 27/54). Corners are bound to the radius variable for the chosen corner style.
 - Custom button shape (optional, chosen in the kickoff): adds a Shape property, Standard or Custom. Custom variants replace the frame's fill and corners with a background shape per size, drawn at that size's typical width (about 150x42, 210x64 and 260x82) so stretching stays invisible. Generated shapes have an organic, hand-drawn edge (not regular zigzags) and are placeholders for the user's own SVGs. The shape is a vector named "Shape", absolutely positioned behind the label, filling the button with Scale constraints and bound to the button's color role. Secondary uses it as an outline.
 
 ## Foundations page
