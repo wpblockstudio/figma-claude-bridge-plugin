@@ -29,6 +29,7 @@ One mode per collection.
 
 Open-license fonts only.
 
+- Display (hero-size type, above the headings): Display/Heading 68/64 in the heading font; Display/Body 26/32 Bold in the body font.
 - Headings: H1 56/64, H2 44/52, H3 34/42, H4 26/34.
 - Body: 4XL 72/80, 3XL 32/44, 2XL 28/38, XL 24/34, Large 22/32, Regular 18/28, Small 16/24, XS 14/22.
 - Eyebrows: line height equals size, at 16, 18 and 22.
