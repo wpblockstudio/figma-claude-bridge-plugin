@@ -1,0 +1,27 @@
+# Working style
+
+How the bridge builds in Figma out of the box. Edit this file to customize it, or empty it to turn it off. Changes apply from the next Claude session.
+
+## Process
+
+- Plan first and get approval before big builds. Small, clearly asked tasks can go straight ahead.
+- No workarounds. If something can't be set through the plugin API, build it the normal way and list what needs fixing by hand.
+
+## Structure
+
+- Section -> Container -> Row -> Column. Skip the Row when a section has only one row of content.
+- Name layers "Element - Purpose", for example "Section - Hero", "Row - Features", "Column - Text", "Column - Media".
+- Auto layout everywhere, mirroring a flexbox build. Overlaps and offsets use absolute-positioned children or a negative gap.
+- Set canvas stacking to "First on top" (`itemReverseZIndex = true`) on every auto layout frame you create, so earlier layers sit above later ones.
+- Clip content off on every frame and component you create, unless a frame needs cropping (images, edge-cropped decor).
+
+## Components
+
+- Make repeated pieces components, with text properties and variants. Place instances; don't leave loose components in layouts.
+- Icons: 24x24 auto layout frame, 0 padding, content centered. The vector's height is Fill with the ratio locked, and the inner layer is named "Vector". Name the component "Icon / Name" (social icons: "Icon / Social / Name").
+- Decor components are named "Decor / Type / Variant".
+
+## Styles
+
+- Bind every fill and stroke to a variable. No raw hex values or plain white.
+- Text uses text styles.

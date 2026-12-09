@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; padding: 16px; font: 12px/1.5 Inter, system-ui, sans-serif; color: var(--figma-color-text); background: var(--figma-color-bg); }
+  p { margin: 0; }
+  #channel { margin: 4px 0 12px; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: 2px; user-select: all; }
+  .muted { color: var(--figma-color-text-secondary); }
+</style>
+</head>
+<body>
+  <p class="muted">Channel id (give this to Claude)</p>
+  <p id="channel">…</p>
+  <p id="status" role="status">Starting…</p>
+  <p class="muted">Keep this window open.</p>
+
+  <script>
+    // Keep in sync with server.js and manifest.json.
+    const PORTS = [39410, 39411, 39412, 39413, 39414];
+    const RETRY_MS = 2000;
+
+    // No look-alike characters (0/o, 1/l/i).
+    const ALPHABET = 'abcdefghjkmnpqrstuvwxyz23456789';
+    const channel = Array.from(
+      crypto.getRandomValues(new Uint8Array(8)),
+      (byte) => ALPHABET[byte % ALPHABET.length],
+    ).join('');
+
+    const sockets = new Map(); // port -> open WebSocket
+    const statusText = document.getElementById('status');
+
+    function showStatus() {
+      statusText.textContent = sockets.size
+        ? `Connected to Claude${sockets.size > 1 ? ` (${sockets.size} sessions)` : ''}`
+        : 'Waiting for Claude…';
+    }
+
+    function connect(port, fileName) {
+      const socket = new WebSocket(`ws://localhost:${port}`);
+
+      socket.onopen = () => {
+        sockets.set(port, socket);
+        socket.send(JSON.stringify({ type: 'hello', channel, fileName }));
+        showStatus();
+      };
+      socket.onmessage = (event) => {
+        parent.postMessage({ pluginMessage: { port, request: JSON.parse(event.data) } }, '*');
+      };
+      socket.onclose = () => {
+        sockets.delete(port);
+        showStatus();
+        setTimeout(connect, RETRY_MS, port, fileName);
+      };
+    }
+
+    window.onmessage = (event) => {
+      const message = event.data.pluginMessage;
+      if (!message) return;
+      if (message.type === 'start') {
+        document.getElementById('channel').textContent = channel;
+        showStatus();
+        PORTS.forEach((port) => connect(port, message.fileName));
+      }
+      if (message.type === 'response' && sockets.has(message.port)) {
+        sockets.get(message.port).send(JSON.stringify(message.response));
+      }
+    };
+  </script>
+</body>
+</html>
