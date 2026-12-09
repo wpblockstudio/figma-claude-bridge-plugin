@@ -21,6 +21,7 @@ The bridge's starting values for a new file. During the kickoff, use these for a
 One mode per collection.
 
 - Primitives: a full 50–900 ramp for each color, with the base color at 500.
+- Color roles follow the design's theme. For a dark design, surface/page is dark and text/primary and text/muted are light; for a light design it's the reverse. Set them from the design during the kickoff.
 - Color roles: brand/primary, accent, dark; surface/page, surface/card, surface/section, surface/highlight; text/primary, text/inverse, text/brand-dark; border.
 - Spacing (rem steps, 18 root): 4, 9, 18, 27, 36, 54, 72, 96, 108, 144. section-y: 96.
 - Radius (rem steps, 18 root): xs 4, sm 9, md 18, lg 27, xl 36, 2xl 54, pill.
@@ -44,7 +45,7 @@ Top-level frames on "Foundations & Components", all 1440 wide (width bound to th
 - Column 2: Type Specimen.
 - Column 3, top to bottom: Spacing, Radius, Icons, Credits & Licenses, Buttons, Decor.
 
-Documentation text uses its own "Doc" styles in Inter, so it stays separate from the template's type: Doc/Title (Bold 34/42) for frame titles, Doc/Heading (Semi Bold 26/34) for group titles, Doc/Body (Regular 18/28), Doc/Label (Regular 16/24) and Doc/Caption (Regular 14/22) for labels. Only live samples, buttons and components use the template's styles.
+Documentation text uses its own "Doc" styles in Inter, so it stays separate from the template's type: Doc/Title (Bold 34/42) for frame titles, Doc/Heading (Semi Bold 26/34) for group titles, Doc/Body (Regular 18/28), Doc/Label (Regular 16/24) and Doc/Caption (Regular 14/22) for labels. Only live samples, buttons and components use the template's styles. All Foundations text, strokes and fills are bound to color roles, never fixed colors: titles and names use text/primary, captions use text/muted, swatch outlines use border/default, and specimen bars and tiles use brand/primary. A dark or light theme then carries through automatically.
 
 - **Swatches:** one group per primitive ramp (group title, then a row of the 50–900 chips, gap 18). Each chip is a 112-wide tile: a 112x72 swatch (radius xs, border/default stroke, fill bound to the variable) with its variable name below in Doc/Caption, text/muted. After the ramps, a "Color roles" group with rows for brand and accent, surface, and text and border, using the same tiles.
 - **Type Specimen:** one row per text style, Display first, then headings, body, labels and buttons. Each row is a Doc/Caption line ("Style · Font Weight, case, size/line height") above a "Lorem ipsum dolor sit amet" sample in that style, gap 4.
