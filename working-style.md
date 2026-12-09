@@ -18,8 +18,9 @@ How the bridge builds in Figma out of the box. Edit this file to customize it, o
 ## Components
 
 - Make repeated pieces components, with text properties and variants. Place instances; don't leave loose components in layouts.
+- Any component that wraps a vector or image graphic: the graphic fills the component exactly, with Scale constraints, so instances stretch cleanly to any size. Icons are the exception and follow the icon rule below.
 - Icons: 24x24 auto layout frame, 0 padding, content centered. The vector's height is Fill with the ratio locked, and the inner layer is named "Vector". Name the component "Icon / Name" (social icons: "Icon / Social / Name").
-- Decor and masks: name components "Decor / Type / Variant" (masks: "Decor / Mask / Name"). The inner vector or image fills the component exactly, with Scale constraints, so instances stretch cleanly to any size. To use a mask, place an instance under the layer to cut and turn on "Use as mask".
+- Decor and masks: name components "Decor / Type / Variant" (masks: "Decor / Mask / Name"). To use a mask, place an instance under the layer to cut and turn on "Use as mask".
 
 ## Styles
 
