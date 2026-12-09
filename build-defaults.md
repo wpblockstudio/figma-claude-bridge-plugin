@@ -6,6 +6,7 @@ The bridge's starting values for a new file. During the kickoff, use these for a
 
 - File name: "Brand - Industry Template".
 - Pages: "Foundations & Components" and "Homepage - Desktop".
+- File thumbnail: the Desktop frame on "Homepage - Desktop" (`figma.setFileThumbnailNodeAsync`), set when that frame is created.
 - Foundations frames: Swatches (one row per ramp), Type specimen, Spacing specimen, Icons, Decor, Buttons, Credits & Licenses.
 
 ## Layout
