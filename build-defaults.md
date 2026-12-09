@@ -35,3 +35,24 @@ Open-license fonts only.
 - Body: 4XL 72/80, 3XL 32/44, 2XL 28/38, XL 24/34, Large 22/32, Regular 18/28, Small 16/24, XS 14/22.
 - Eyebrows: line height equals size, at 16, 18 and 22.
 - Buttons: Default 18/28 Bold, Large 22/32 Bold.
+
+## Foundations page layout
+
+Top-level frames on "Foundations & Components", all 1440 wide (width bound to the frame variable), vertical auto layout, height Hug, padding 54, gap 36, fill surface/page, no corner radius. Three columns 96 apart (x = 0, 1536, 3072), frames in a column stacked 96 apart:
+
+- Column 1: Swatches.
+- Column 2: Type Specimen.
+- Column 3, top to bottom: Spacing, Radius, Icons, Credits & Licenses, Buttons, Decor.
+
+Documentation text uses its own "Doc" styles in Inter, so it stays separate from the template's type: Doc/Title (Bold 34/42) for frame titles, Doc/Heading (Semi Bold 26/34) for group titles, Doc/Body (Regular 18/28), Doc/Label (Regular 16/24) and Doc/Caption (Regular 14/22) for labels. Only live samples, buttons and components use the template's styles.
+
+- **Swatches:** one group per primitive ramp (group title, then a row of the 50–900 chips, gap 18). Each chip is a 112-wide tile: a 112x72 swatch (radius xs, border/default stroke, fill bound to the variable) with its variable name below in Doc/Caption, text/muted. After the ramps, a "Color roles" group with rows for brand and accent, surface, and text and border, using the same tiles.
+- **Type Specimen:** one row per text style, Display first, then headings, body, labels and buttons. Each row is a Doc/Caption line ("Style · Font Weight, case, size/line height") above a "Lorem ipsum dolor sit amet" sample in that style, gap 4.
+- **Spacing:** one row per spacing variable: a 24-tall bar (fill brand/primary, width bound to the variable) and its value in Doc/Label, gap 18. Rows 18 apart, with section-y last.
+- **Radius:** a row of 144x96 tiles (fill brand/primary, all corners bound to the radius variable), each labeled "name · value" in Doc/Label, tiles 36 apart, pill last.
+- **Icons:** the icon components in a row, 18 apart.
+- **Credits & Licenses:** one entry per font: the font name in Doc/Heading and its use and license in Doc/Body, text/muted.
+- **Buttons:** the Button component set on a surface/brand panel (padding 36, gap 18), then a Nav Link component on a surface/section panel.
+- **Decor:** one row per decor type, 54 apart.
+
+On a new build, Icons, Buttons and Decor start empty, holding only their title until those components exist.
