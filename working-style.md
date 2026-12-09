@@ -10,7 +10,7 @@ How the bridge builds in Figma out of the box. Edit this file to customize it, o
 ## Structure
 
 - Section -> Container -> Row -> Column. Skip the Row when a section has only one row of content.
-- Name layers "Element - Purpose", for example "Section - Hero", "Row - Features", "Column - Text", "Column - Media".
+- Name structural layers (Section, Container, Row, Column) "Element - Purpose", for example "Section - Hero", "Row - Features", "Column - Text", "Column - Media". Other layers and inner groupings just need a clear, descriptive name in any format, such as "Headline", "Buttons" or "Image / Hero".
 - Auto layout everywhere, mirroring a flexbox build. Overlaps and offsets use absolute-positioned children or a negative gap.
 - Set canvas stacking to "First on top" (`itemReverseZIndex = true`) on every auto layout frame you create, so earlier layers sit above later ones.
 - Clip content off on every frame and component you create, unless a frame needs cropping (images, edge-cropped decor).
