@@ -5,9 +5,8 @@ The bridge's starting values for a new file. During the kickoff, use these for a
 ## File
 
 - File name: "Brand - Industry Template".
-- Pages: "Foundations & Components" and "Homepage - Desktop".
+- Pages: "Foundations & Components" (laid out as in "Foundations page" below) and "Homepage - Desktop".
 - File thumbnail: the Desktop frame on "Homepage - Desktop" (`figma.setFileThumbnailNodeAsync`), set when that frame is created.
-- Foundations frames: Swatches (one row per ramp), Type specimen, Spacing specimen, Icons, Decor, Buttons, Credits & Licenses.
 
 ## Layout
 
@@ -37,7 +36,7 @@ Open-license fonts only.
 - Eyebrows: line height equals size, at 16, 18 and 22.
 - Buttons: Default 18/28 Bold, Large 22/32 Bold.
 
-## Foundations page layout
+## Foundations page
 
 Top-level frames on "Foundations & Components", all 1440 wide (width bound to the frame variable), vertical auto layout, height Hug, padding 54, gap 36, no corner radius. The fill is bound to the template's own surface/page color role (never a fixed color), so each Foundations page matches its template's design. Three columns 96 apart (x = 0, 1536, 3072), frames in a column stacked 96 apart:
 
