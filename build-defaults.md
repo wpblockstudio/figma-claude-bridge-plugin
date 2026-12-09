@@ -38,8 +38,8 @@ Open-license fonts only.
 
 ## Components
 
-- Button: one component set with Style (Primary, Secondary, Accent), Size (Small, Default, Large) and Shape properties, plus a Label text property and an optional icon (any icon, left or right). Padding steps: Small 9/27, Default 18/36, Large 27/54. Shape is Pill (full radius) unless the user picks Pill + Rough in the kickoff.
-- Rough buttons (optional): each size gets its own hand-drawn background shape with an organic, painted edge (not regular zigzags), drawn at that size's typical width (about 150x42, 210x64 and 260x82) so stretching stays invisible. The shape is a vector named "Shape", absolutely positioned behind the label, filling the button with Scale constraints and bound to the button's color role. Secondary uses the shape as an outline. Generated shapes are placeholders that the user can replace with their own SVGs.
+- Button: one component set with Style (Primary, Secondary, Accent) and Size (Small, Default, Large) properties, plus a Label text property and an optional icon (any icon, left or right). Padding steps: Small 9/27, Default 18/36, Large 27/54. Corners follow the radius the design calls for, bound to a radius variable.
+- Custom button shape (optional, chosen in the kickoff): adds a Shape property, Standard or Custom. Custom variants replace the frame's fill and corners with a background shape per size, drawn at that size's typical width (about 150x42, 210x64 and 260x82) so stretching stays invisible. Generated shapes have an organic, hand-drawn edge (not regular zigzags) and are placeholders for the user's own SVGs. The shape is a vector named "Shape", absolutely positioned behind the label, filling the button with Scale constraints and bound to the button's color role. Secondary uses it as an outline.
 
 ## Foundations page
 
