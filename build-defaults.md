@@ -40,6 +40,7 @@ Open-license fonts only.
 
 - Button: one component set. Its corner style, sizes, styles, text case and custom shape option come from the kickoff, never from a default. Structure: Style and Size variant properties, a Label text property, and an optional icon (any icon, left or right). Padding scales with size on the spacing scale (for example Small 9/27, Default 18/36, Large 27/54). Corners are bound to the radius variable for the chosen corner style.
 - Custom button shape (optional, chosen in the kickoff): adds a Shape property, Standard or Custom. Custom variants replace the frame's fill and corners with a background shape per size, drawn at that size's typical width (about 150x42, 210x64 and 260x82) so stretching stays invisible. Generated shapes have an organic, hand-drawn edge (not regular zigzags) and are placeholders for the user's own SVGs. The shape is a vector named "Shape", absolutely positioned behind the label, filling the button with Scale constraints and bound to the button's color role. Secondary uses it as an outline.
+- Heading Lockup: one component set used for section headings. Size variants Large (H1 with the large body style), Normal (H2 with Body/Large) and Small (H3 with Body/Regular), each in Align Left and Center. Add a Hero size only when the template's display styles suit a lockup. Vertical auto layout: Eyebrow, Heading, then Body (fill width). Boolean properties for Eyebrow and Body (on by default) and text properties for Eyebrow Text, Heading and Body Text. Uses the template's own text styles and color roles. Template-specific decor behind or beside the heading (a highlight swatch, a burst) goes in as extra boolean properties, off by default, positioned absolutely or alongside so toggling it never shifts the layout.
 
 ## Foundations page
 
@@ -47,7 +48,7 @@ Top-level frames on "Foundations & Components", all 1440 wide (width bound to th
 
 - Column 1: Swatches.
 - Column 2: Type Specimen.
-- Column 3, top to bottom: Spacing, Radius, Icons, Credits & Licenses, Buttons, Decor.
+- Column 3, top to bottom: Spacing, Radius, Icons, Credits & Licenses, Buttons, Decor, Headings.
 
 Documentation text uses its own "Doc" styles in Inter, so it stays separate from the template's type: Doc/Title (Bold 34/42) for frame titles, Doc/Heading (Semi Bold 26/34) for group titles, Doc/Body (Regular 18/28), Doc/Label (Regular 16/24) and Doc/Caption (Regular 14/22) for labels. Only live samples, buttons and components use the template's styles. All Foundations text, strokes and fills are bound to color roles, never fixed colors: titles and names use text/primary, captions use text/muted, swatch outlines use border/default, and specimen bars and tiles use brand/primary. A dark or light theme then carries through automatically.
 
@@ -59,5 +60,6 @@ Documentation text uses its own "Doc" styles in Inter, so it stays separate from
 - **Credits & Licenses:** one entry per font: the font name in Doc/Heading and its use and license in Doc/Body, text/muted.
 - **Buttons:** the Button component set on a surface/brand panel (padding 36, gap 18), then a Nav Link component on a surface/section panel.
 - **Decor:** one row per decor type, 54 apart.
+- **Headings:** the Heading Lockup component set stacked vertically, 54 apart.
 
-On a new build, Icons, Buttons and Decor start empty, holding only their title until those components exist.
+On a new build, Icons, Buttons, Decor and Headings start empty, holding only their title until those components exist.
