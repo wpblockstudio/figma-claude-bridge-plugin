@@ -23,6 +23,7 @@ How the bridge builds in Figma out of the box. Edit this file to customize it, o
 - Swapping in a user's graphic (such as a custom button shape): replace the vector inside the main component, keep its layer name and position in the stack, size it to fill the component with Scale constraints, and bind its fill (or stroke, for outline styles) to the same color role as before. Do this in every variant that uses it, so instances keep working.
 - Decor: name components "Decor / Type / Variant".
 - Masks: make reusable mask shapes components (named "Mask / Name" unless the file groups them elsewhere). To use one, put the masked layer and a mask instance together in their own frame, with the mask under the layer it cuts, stretched to fit, and "Use as mask" on. Only the layers meant to be cut go in that frame; content stays outside it.
+- After adding a component to a Foundations frame, make sure the frame hugs its contents (height Hug, nothing spilling past its edges), then restack the frames in that column 96 apart so none overlap.
 
 ## Styles
 
