@@ -38,7 +38,7 @@ Open-license fonts only.
 
 ## Foundations page layout
 
-Top-level frames on "Foundations & Components", all 1440 wide (width bound to the frame variable), vertical auto layout, height Hug, padding 54, gap 36, fill surface/page, no corner radius. Three columns 96 apart (x = 0, 1536, 3072), frames in a column stacked 96 apart:
+Top-level frames on "Foundations & Components", all 1440 wide (width bound to the frame variable), vertical auto layout, height Hug, padding 54, gap 36, no corner radius. The fill is bound to the template's own surface/page color role (never a fixed color), so each Foundations page matches its template's design. Three columns 96 apart (x = 0, 1536, 3072), frames in a column stacked 96 apart:
 
 - Column 1: Swatches.
 - Column 2: Type Specimen.
